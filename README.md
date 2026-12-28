@@ -6,9 +6,19 @@ An enhancer for the ZX Spectrum Next of the Spectrum game Spy vs Spy, which was 
 
 Two spies search an embassy for the same secrets. Each has a view of his own, and a box of traps for the other.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Spy vs Spy Enhancer](https://spun.nextbestnetwork.com/catalogue/7m9gvy). On a Next with SPUN:
+
+```
+.spun get 7m9gvy
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/7m9gvy/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/spy_vs_spy](https://www.stalepixels.com/dev/spooge/spy_vs_spy/).
+
 ## Start it
 
-Put `SpyVsSpy.nex` in a folder of its own on the SD card, and open it in the NextZXOS Browser. The first run downloads the original tape through the Next's WiFi and saves it as `SPYVSPY1.TAP`, beside the NEX. Later runs need no network. You can also put the file there yourself. It must be 48950 bytes with CRC32 `352CE49D`. The program checks it at each start, and never writes over a file that is on the card.
+Open `SpyVsSpy.nex` in the NextZXOS Browser. The first run downloads the original tape through the Next's WiFi and saves it as `SPYVSPY1.TAP`, beside the NEX. Later runs need no network. You can also put the file there yourself. It must be 48950 bytes with CRC32 `352CE49D`. The program checks it at each start, and never writes over a file that is on the card.
 
 ## Play
 
