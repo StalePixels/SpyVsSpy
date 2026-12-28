@@ -1,0 +1,8 @@
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+view.c
+room.c
+text.c
+panel.c
+menu.c
